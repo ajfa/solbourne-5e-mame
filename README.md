@@ -169,3 +169,7 @@ line, so a working screen shows the tail of the boot with no keyboard involved.
 ## License
 
 BSD-3-Clause, the same as the MAME source it is built against. See LICENSE.
+
+## AI assistance
+
+Written with the help of Claude (Anthropic).
